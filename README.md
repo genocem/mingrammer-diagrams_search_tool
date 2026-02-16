@@ -1,4 +1,4 @@
-#This project was vibe coded cause i needed smth to use fast, i have a presentation due !!!
+# This project was vibe coded cause i needed smth to use fast, i have a presentation due !!!
 # Diagrams Icon Search 
 A web-based search tool for the mingrammer/diagrams library.
 
